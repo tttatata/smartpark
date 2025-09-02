@@ -1,0 +1,20 @@
+[33m361321d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m HEAD@{0}: checkout: moving from main to main
+[33m361321d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m HEAD@{1}: commit: Merge toàn bộ thay đổi hiện tại vào main: tích hợp ONNX, cập nhật giao diện, xử lý ảnh
+[33m48754d6[m[33m ([m[1;32mrestore-adsasd[m[33m)[m HEAD@{2}: rebase (abort): returning to refs/heads/main
+[33m43d1841[m[33m ([m[1;32myolo-integration[m[33m)[m HEAD@{3}: checkout: moving from 43d1841a2b7b2ed9ec1a555b261943673509741e to yolo-integration
+[33m43d1841[m[33m ([m[1;32myolo-integration[m[33m)[m HEAD@{4}: commit: Lưu tạm thời thay đổi trước khi chuyển nhánh
+[33m9f16989[m HEAD@{5}: rebase (continue): test quét biển số ok
+[33m48754d6[m[33m ([m[1;32mrestore-adsasd[m[33m)[m HEAD@{6}: checkout: moving from restore-adsasd to 48754d6
+[33m48754d6[m[33m ([m[1;32mrestore-adsasd[m[33m)[m HEAD@{7}: checkout: moving from 48754d6547ea5ee1affa36def64de8e9acdcb75e to restore-adsasd
+[33m48754d6[m[33m ([m[1;32mrestore-adsasd[m[33m)[m HEAD@{8}: checkout: moving from test to 48754d6
+[33m6e5ab30[m[33m ([m[1;31mparking/test[m[33m)[m HEAD@{9}: reset: moving to HEAD
+[33m6e5ab30[m[33m ([m[1;31mparking/test[m[33m)[m HEAD@{10}: checkout: moving from 6e5ab3049aec933507a4cec516d9e9805234bcda to test
+[33m6e5ab30[m[33m ([m[1;31mparking/test[m[33m)[m HEAD@{11}: rebase (start): checkout parking/test
+[33m48754d6[m[33m ([m[1;32mrestore-adsasd[m[33m)[m HEAD@{12}: commit: ádsasd
+[33mce91996[m HEAD@{13}: commit: test quét biển số ok
+[33m4e9c5c5[m HEAD@{14}: checkout: moving from test to main
+[33m6e5ab30[m[33m ([m[1;31mparking/test[m[33m)[m HEAD@{15}: checkout: moving from test to test
+[33m6e5ab30[m[33m ([m[1;31mparking/test[m[33m)[m HEAD@{16}: commit: ádasd
+[33m4e9c5c5[m HEAD@{17}: checkout: moving from main to test
+[33m4e9c5c5[m HEAD@{18}: commit: ,fmmf
+[33m4c587a8[m HEAD@{19}: clone: from https://github.com/tttatata/demoflutter.git

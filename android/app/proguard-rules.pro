@@ -1,0 +1,3 @@
+-keep class io.flutter.** { *; }
+-keep class com.google.mlkit.** { *; }
+-keep class io.github.jonathanxx.** { *; }

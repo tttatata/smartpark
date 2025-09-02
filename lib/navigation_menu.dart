@@ -1,0 +1,63 @@
+import 'package:app/util/helpers/helper_functions.dart';
+import 'package:app/views/favourite/favourite_view.dart';
+import 'package:app/views/home/home_view.dart';
+import 'package:app/views/settings/settings_view.dart';
+import 'package:app/views/store/store_view.dart';
+import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:iconsax/iconsax.dart';
+
+class NavigationMenu extends StatelessWidget {
+  const NavigationMenu({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final controller = Get.put(NavigationController());
+    final darkMode = THelperFunctions.isDarkMode(context);
+    return Scaffold(
+      bottomNavigationBar: Obx(
+        () => NavigationBar(
+          height: 80,
+          elevation: 0,
+          selectedIndex: controller.selectedIndex.value,
+          onDestinationSelected: (index) =>
+              controller.selectedIndex.value = index,
+          backgroundColor: darkMode ? Colors.black : Colors.white,
+          indicatorColor: darkMode
+              ? Colors.white.withOpacity(0.1)
+              : Colors.black.withOpacity(0.1),
+          destinations: const [
+            NavigationDestination(
+              icon: Icon(Iconsax.home),
+              label: 'trang chủ',
+            ),
+            NavigationDestination(
+              icon: Icon(Iconsax.car),
+              label: 'Xe',
+            ),
+            NavigationDestination(
+              icon: Icon(Iconsax.chart),
+              label: 'Thống kê',
+            ),
+            NavigationDestination(
+              icon: Icon(Iconsax.settings),
+              label: 'Cài đặt',
+            ),
+          ],
+        ),
+      ),
+      body: Obx(() => controller.screens[controller.selectedIndex.value]),
+    );
+  }
+}
+
+class NavigationController extends GetxController {
+  final Rx<int> selectedIndex = 0.obs;
+
+  final screens = [
+    const HomeView(),
+    const StoreView(),
+    const FavouriteView(),
+    const SettingsView(),
+  ];
+}
